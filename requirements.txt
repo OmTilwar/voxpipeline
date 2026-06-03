@@ -1,0 +1,25 @@
+# Core
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+numpy>=1.24.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pydub>=0.25.1
+
+# Speaker Diarization
+pyannote.audio>=3.1.0
+
+# Media Acquisition
+yt-dlp>=2023.10.0
+
+# API & Utilities
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

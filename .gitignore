@@ -1,0 +1,41 @@
+# Data
+data/
+logs/
+.checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (downloaded at runtime)
+models/
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
